@@ -1,0 +1,196 @@
+# Broken Heart Love Tribute - HTML/CSS Code
+
+Here's a beautiful, responsive code for your heartfelt message with a broken heart theme that you can host on GitHub:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Always in My Heart</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@700&display=swap');
+        
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffc0cb, #ff6b8b, #ff1493);
+            font-family: 'Playfair Display', serif;
+            color: #fff;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .container {
+            text-align: center;
+            max-width: 800px;
+            padding: 40px;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 1;
+            backdrop-filter: blur(5px);
+        }
+        
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            margin-bottom: 30px;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .quote {
+            font-size: 1.5rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+        
+        .hindi {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin: 25px 0;
+            line-height: 1.8;
+        }
+        
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            margin-top: 40px;
+        }
+        
+        .heart {
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            background: #fff;
+            transform: rotate(45deg);
+            opacity: 0.7;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .heart:before, .heart:after {
+            content: '';
+            width: 40px;
+            height: 40px;
+            background: #fff;
+            border-radius: 50%;
+            position: absolute;
+        }
+        
+        .heart:before {
+            top: -20px;
+            left: 0;
+        }
+        
+        .heart:after {
+            top: 0;
+            left: -20px;
+        }
+        
+        .broken-heart {
+            position: absolute;
+            font-size: 100px;
+            opacity: 0.1;
+            z-index: 0;
+            animation: pulse 4s ease infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: rotate(45deg) translateY(0);
+            }
+            50% {
+                transform: rotate(45deg) translateY(-20px);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 0.1;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.15;
+            }
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .quote, .hindi {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Broken heart background elements -->
+    <div class="broken-heart" style="top: 10%; left: 10%;">💔</div>
+    <div class="broken-heart" style="top: 80%; left: 80%;">💔</div>
+    <div class="broken-heart" style="top: 20%; left: 70%;">💔</div>
+    <div class="broken-heart" style="top: 70%; left: 20%;">💔</div>
+    
+    <!-- Floating hearts -->
+    <div class="heart" style="top: 20%; left: 20%; animation-delay: 0s;"></div>
+    <div class="heart" style="top: 60%; left: 80%; animation-delay: 1s;"></div>
+    <div class="heart" style="top: 30%; left: 50%; animation-delay: 2s;"></div>
+    <div class="heart" style="top: 80%; left: 30%; animation-delay: 3s;"></div>
+    
+    <div class="container">
+        <h1>The chapter is closed for you…<br>But not for me.💔</h1>
+        
+        <div class="hindi">
+            "मैंने कभी ये प्यार तुम्हारे जवाब के लिए नहीं किया था।<br>
+            तुम्हारे मना कर देने से ये खत्म नहीं होगा…<br>
+            क्योंकि ये मेरे दिल में था, है — और रहेगा।"
+        </div>
+        
+        <div class="quote">
+            "For you, this is 'The End',<br>
+            But for me…<br>
+            This is 'Always'."
+        </div>
+        
+        <div class="signature">🕊️</div>
+    </div>
+</body>
+</html>
+```
+
+## How to Use This Code:
+
+1. Copy the entire code above
+2. Create a new repository on GitHub
+3. Add a new file named `index.html` and paste this code
+4. Enable GitHub Pages in your repository settings
+
+## Features:
+
+- Beautiful gradient background in romantic pink shades
+- Animated broken heart symbols in the background
+- Floating heart animations
+- Elegant typography with English and Hindi text
+- Fully responsive design that works on mobile devices
+- Subtle blur effect for the text container
+- Soft animations that convey emotion without being distracting
+
+You can customize the colors, text, or animations by editing the CSS section. The current design uses a romantic pink color scheme with transparent elements to create a soft, emotional feel that matches your heartfelt message.
+
+Would you like me to make any specific adjustments to the design?
